@@ -1,5 +1,7 @@
 # Inventory Chatbot (Gemini)
 
+<img width="1587" height="626" alt="Screenshot 2025-10-30 at 21 03 37" src="https://github.com/user-attachments/assets/ed0ada2e-c228-4986-9c32-7af93cc7c0ca" />
+
 Minimal AI chat service answering inventory questions and returning the exact "present query" (SQL). Uses Python stdlib + pydantic only.
 
 ## Features
